@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Custom Curve Evaluator</title>
+</head>
+<body>
+  <h1>Custom Float Curve Evaluator</h1>
+<p>This tool lets you define keyframes for a float curve and evaluate its value at any X position using linear interpolation. Input keyframes as x,y pairs and get the interpolated Y result.</p>
+<br>
+<h2>
+  How to use it:
+</h2>
+<p>To use this tool, start by entering your keyframes in the text area. Each keyframe should be on its own line, written as two numbers separated by a comma: the X value first, then the Y value. For example, to define a curve that starts at (0.0, 0.0), dips to (0.5, 0.2), and ends at (1.0, 1.0), you would enter:
+<br>
+  <p class="lowspace">0.0,0.0</p>
+  <p class="lowspace">0.5,0.2</p>
+  <p class="lowspace">1.0,1.0</p>
+  <br>
+  <br>
+  Once your keyframes are entered, go to the input box labeled "Enter X" and type the X value you want to evaluate. This is the point along the horizontal axis where you want to know the corresponding Y value on your curve.
+  
+  After you’ve entered the X value, click the "Evaluate Curve" button. The tool will use linear interpolation to calculate the Y value at that X, based on the keyframes you provided. The result will be shown below the button.
+  
+  Make sure your keyframes are sorted correctly from lowest to highest X values, or the tool may not work as expected. You can input decimal numbers for both X and Y.</p>
+  <br>
+  <label for="keyInput">Define Keyframes (one per line, format: x,y):</label><br>
+  <textarea id="keyInput" rows="5" cols="30">
+0.0,0.0
+0.5,0.2
+1.0,1.0
+  </textarea><br><br>
+
+  <label for="xInput">Enter X (e.g. 0.75):</label>
+  <input type="number" id="xInput" step="0.01" value="0.75"><br><br>
+
+  <button onclick="evaluate2()">Evaluate Curve</button>
+
+  <p id="result"></p>
+
+  <script>
+    function parseKeys(inputText) {
+      const lines = inputText.trim().split('\n');
+      const parsedKeys = [];
+
+      for (const line of lines) {
+        const [xStr, yStr] = line.split(',').map(s => s.trim());
+        const x = parseFloat(xStr);
+        const y = parseFloat(yStr);
+        if (!isNaN(x) && !isNaN(y)) {
+          parsedKeys.push({ x, y });
+        }
+      }
+
+      // Ensure keys are sorted by x value
+      parsedKeys.sort((a, b) => a.x - b.x);
+
+      return parsedKeys;
+    }
+
+    function evaluateCurveAtX(keys, x) {
+      if (keys.length === 0) return null;
+      if (x <= keys[0].x) return keys[0].y;
+      if (x >= keys[keys.length - 1].x) return keys[keys.length - 1].y;
+
+      for (let i = 0; i < keys.length - 1; i++) {
+        const a = keys[i];
+        const b = keys[i + 1];
+
+        if (x >= a.x && x <= b.x) {
+          const t = (x - a.x) / (b.x - a.x);
+          return a.y + t * (b.y - a.y);
+        }
+      }
+
+      return null;
+    }
+
+    function evaluate2() {
+      const keyText = document.getElementById('keyInput').value;
+      const x = parseFloat(document.getElementById('xInput').value);
+      const keys = parseKeys(keyText);
+      const y = evaluateCurveAtX(keys, x);
+
+      const resultEl = document.getElementById('result');
+      if (y !== null) {
+        resultEl.innerText = `Curve value at x = ${x.toFixed(4)} is y = ${y.toFixed(4)}`;
+      } else {
+        resultEl.innerText = "Invalid input or curve.";
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #1e1e1e;
+      color: #f0cfa0;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+  
+    h1, h2 {
+      color: #ffb86c;
+    }
+  
+    p {
+      line-height: 1.6;
+      color: #e0b080;
+    }
+  
+    label {
+      display: block;
+      margin-top: 15px;
+      color: #ffcb8e;
+      font-weight: bold;
+    }
+  
+    textarea, input[type="number"] {
+      background-color: #2a2a2a;
+      color: #ffe8c1;
+      border: 1px solid #ffb86c;
+      border-radius: 5px;
+      padding: 8px;
+      width: 100%;
+      max-width: 300px;
+      margin-top: 5px;
+    }
+  
+    button {
+      background-color: #ff7e5f;
+      color: #1e1e1e;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+  
+    button:hover {
+      background-color: #ff9671;
+    }
+  
+    #result {
+      margin-top: 20px;
+      font-size: 1.2em;
+      color: #ffd6a5;
+    }
+    
+    .lowspace {
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+  </style>
+  
+</body>
+</html>

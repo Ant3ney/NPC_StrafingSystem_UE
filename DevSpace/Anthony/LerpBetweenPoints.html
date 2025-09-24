@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Percent Between Points</title>
+  <style>
+    body {
+      background-color: #1e1e1e;
+      color: #f0cfa0;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #ffb86c;
+    }
+
+    p {
+      line-height: 1.6;
+      color: #e0b080;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      color: #ffcb8e;
+      font-weight: bold;
+    }
+
+    input[type="number"] {
+      background-color: #2a2a2a;
+      color: #ffe8c1;
+      border: 1px solid #ffb86c;
+      border-radius: 5px;
+      padding: 8px;
+      width: 100%;
+      max-width: 300px;
+      margin-top: 5px;
+    }
+
+    button {
+      background-color: #ff7e5f;
+      color: #1e1e1e;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff9671;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 1.2em;
+      color: #ffd6a5;
+    }
+  </style>
+</head>
+<body>
+  <h1>Find a Point Between Two Values</h1>
+  <p>This tool lets you calculate the point C that is a percentage of the way from point A to point B using linear interpolation.</p>
+
+  <label for="aInput">Point A:</label>
+  <input type="number" id="aInput" value="-1454">
+
+  <label for="bInput">Point B:</label>
+  <input type="number" id="bInput" value="184">
+
+  <label for="percentInput">Percent from A to B (e.g. 35):</label>
+  <input type="number" id="percentInput" value="35" min="0" max="100">
+
+  <button onclick="calculate()">Calculate Point C</button>
+
+  <p id="result"></p>
+
+  <script>
+    function calculate() {
+      const a = parseFloat(document.getElementById('aInput').value);
+      const b = parseFloat(document.getElementById('bInput').value);
+      const percent = parseFloat(document.getElementById('percentInput').value);
+
+      if (isNaN(a) || isNaN(b) || isNaN(percent)) {
+        document.getElementById('result').innerText = "Please enter valid numbers.";
+        return;
+      }
+
+      const t = percent / 100;
+      const c = a + (b - a) * t;
+
+      document.getElementById('result').innerText = `Point C (at ${percent}% between A and B) is: ${c.toFixed(4)}`;
+    }
+  </script>
+</body>
+</html>

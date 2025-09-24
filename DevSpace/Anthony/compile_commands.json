@@ -1,0 +1,80 @@
+[
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Intermediate/Build/Win64/x64/UnrealEditor/Development/FlankProject_UE56/PerModuleInline.gen.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Intermediate/Build/Win64/x64/UnrealEditor/Development/FlankProject_UE56/PerModuleInline.gen.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Intermediate/Build/Win64/x64/UnrealEditor/Development/FlankProject_UE56/PerModuleInline.gen.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Module.Flanking_System.gen.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Module.Flanking_System.gen.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Module.Flanking_System.gen.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/PerModuleInline.gen.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/PerModuleInline.gen.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/PerModuleInline.gen.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/AIFlankTo.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/AIFlankTo.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/AIFlankTo.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/CustomMath.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/CustomMath.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/CustomMath.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/FlankArea.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankArea.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankArea.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/FlankNavModifierActor.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankNavModifierActor.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankNavModifierActor.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/FlankQueryFilter.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankQueryFilter.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankQueryFilter.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/FlankQueryFilterHighCost.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankQueryFilterHighCost.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankQueryFilterHighCost.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/FlankingSystemUtilities.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankingSystemUtilities.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/FlankingSystemUtilities.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/Flanking_System.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Flanking_System.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Flanking_System.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Source/Flanking_System/Private/Flanking_SystemBPLibrary.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Flanking_SystemBPLibrary.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Plugins/Flanking_System/Intermediate/Build/Win64/x64/UnrealEditor/Development/Flanking_System/Flanking_SystemBPLibrary.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Source/FlankProject_UE56/FlankProject_UE56.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Intermediate/Build/Win64/x64/UnrealEditor/Development/FlankProject_UE56/FlankProject_UE56.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/FlankProject_UE56/Intermediate/Build/Win64/x64/UnrealEditor/Development/FlankProject_UE56/FlankProject_UE56.cpp.obj"
+	}
+]
