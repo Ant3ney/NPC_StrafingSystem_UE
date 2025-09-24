@@ -1,0 +1,46 @@
+# Unreal Engine generated files and folders
+Binaries/
+Build/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+.vscode/
+.idea/
+
+# Visual Studio and other IDE files
+*.VC.db
+*.VC.opendb
+*.sdf
+*.suo
+*.user
+*.sln.DotSettings.user
+*.opensdf
+*.code-workspace
+
+# Precompiled Headers and Object files
+*.gch
+*.pch
+*.obj
+*.o
+*.lo
+*.slo
+
+# Dynamic Libraries and Executables
+*.dll
+*.lib
+*.so
+*.dylib
+*.pdb
+*.exe
+*.app
+*.ipa
+
+# Log files
+*.log
+
+# Other temporary or system files
+*~
+*.bak
+*.tmp
+temp/
